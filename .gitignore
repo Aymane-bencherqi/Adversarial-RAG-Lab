@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# Databases
+chroma_db/
+chroma_db_test/
+
+# IDE
+.cursor/
+.vscode/
+
+# Testing scripts
+scratch_test.py
+test_prompt.py
+test_retrieval.py
